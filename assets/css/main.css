@@ -2920,9 +2920,3 @@ input, select, textarea {
 		justify-content: center;
 		}
 
-		@media screen and (min-width: 981px) {
-		#portfolio .row > .col-4 {
-			width: 50%;
-		}
-		}
-
