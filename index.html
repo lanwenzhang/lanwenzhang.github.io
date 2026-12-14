@@ -31,7 +31,11 @@
 		
 		<!-- Home -->
 		<article id="top" class="wrapper style1 dark fullscreen"
-			style="height: 55vh; position: relative; background-image: url('/images/photography_banner.webp'); background-size: cover; background-position: center;">
+			style="height: 55vh; position: relative;">
+			<picture class="hero-background">
+				<source type="image/webp" srcset="/images/photography_banner.webp" />
+				<img src="/images/fallback/photography_banner.jpg" alt="" />
+			</picture>
 			
 			<div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
               background: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
@@ -42,7 +46,10 @@
     
 				<!-- left profile -->
 				<div style="flex-shrink: 0;">
-					<img src="/images/resume_profile.webp" alt="Lanwen Zhang" style="width: 150px; height: 150px; border-radius: 50%;" />
+					<picture>
+						<source type="image/webp" srcset="/images/resume_profile.webp" />
+						<img src="/images/fallback/resume_profile.png" alt="Lanwen Zhang" style="width: 150px; height: 150px; border-radius: 50%;" />
+					</picture>
 				</div>
 
 				<!-- right information -->
@@ -72,22 +79,37 @@
 					<div class="row">
 						<div class="col-4 col-4-medium col-12-small">
 							<article class="box style2" style="background-color: #1a1a1a;">
-								<a href="3d/" class="image featured"><img src="images/pic01.png" alt="3D" /></a>
-								<h3 style="font-size: 1.3em;"><a href="3d/">3D</a></h3>
-							</article>
-						</div>
-						<div class="col-4 col-4-medium col-12-small">
-							<article class="box style2" style="background-color: #1a1a1a;">
-								<a href="breaking/" class="image featured"><img src="images/breaking_banner.webp" alt="Breaking" /></a>
+								<a href="breaking/" class="image featured">
+									<picture>
+										<source type="image/webp" srcset="/images/breaking_banner.webp" />
+										<img src="/images/fallback/about_bboy2.jpg" alt="Breaking" />
+									</picture>
+								</a>
 								<h3 style="font-size: 1.3em;"><a href="breaking/">Breaking</a></h3>
 							</article>
 						</div>
 						<div class="col-4 col-4-medium col-12-small">
 							<article class="box style2" style="background-color: #1a1a1a;">
-								<a href="photography/" class="image featured"><img src="images/photography_card.jpg" alt="Photography" /></a>
+								<a href="photography/" class="image featured">
+									<picture>
+										<source type="image/webp" srcset="/images/photography_card.webp" />
+										<img src="/images/fallback/photography_card.jpg" alt="Photography" />
+									</picture>
+								</a>
 								<h3 style="font-size: 1.3em;"><a href="photography/">Photography</a></h3>
 							</article>
-						</div>	
+						</div>
+						<div class="col-4 col-4-medium col-12-small">
+							<article class="box style2" style="background-color: #1a1a1a;">
+								<a href="3d/" class="image featured">
+									<picture>
+										<source type="image/webp" srcset="/images/pic01.webp" />
+										<img src="/images/fallback/pic01.jpg" alt="3D" />
+									</picture>
+								</a>
+								<h3 style="font-size: 1.3em;"><a href="3d/">3D</a></h3>
+							</article>
+						</div>
 					</div>
 				</div>
 			</article>

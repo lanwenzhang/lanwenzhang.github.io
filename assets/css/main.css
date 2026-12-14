@@ -2168,6 +2168,22 @@ input, select, textarea {
 		text-align: left;
 	}
 
+		.hero-background {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+
+		.hero-background img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			object-position: center;
+		}
+
 		#top .image {
 			border-radius: 100%;
 			width: 20em;
@@ -2582,11 +2598,16 @@ input, select, textarea {
 	margin: 1.5em auto;
 	}
 
+	.about-image-twin img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
 	.about-image-twin {
 	flex: 1 1 calc(50% - 0.5em);
 	max-width: calc(50% - 0.5em);
 	height: auto;
-	border-radius: 0.5em;
 	}
 
 	@media screen and (max-width: 768px) {
@@ -2596,6 +2617,26 @@ input, select, textarea {
 		}
 	}
 
+
+	.photography-gallery {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: clamp(8px, 2vw, 1em);
+		margin-bottom: 1.5em;
+	}
+
+	.photography-gallery picture:first-child {
+		grid-column: 1 / -1;
+		justify-self: center;
+		width: 100%;
+		max-width: 24rem;
+	}
+
+	.photography-gallery img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
 
 	.about-video-container {
 	max-width: 800px;

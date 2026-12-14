@@ -30,7 +30,11 @@
 		
 		<!-- Home -->
 		<article id="top" class="wrapper style1 dark fullscreen"
-			style="height: 55vh; position: relative; background-image: url('/images/about_banner.jpg'); background-size: cover; background-position: center;">
+			style="height: 55vh; position: relative;">
+			<picture class="hero-background">
+				<source type="image/webp" srcset="/images/about_banner.webp" />
+				<img src="/images/fallback/about_banner.jpg" alt="" />
+			</picture>
 			
 			<div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;
               background: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
@@ -41,7 +45,10 @@
     
 				<!-- left profile -->
 				<div style="flex-shrink: 0;">
-					<img src="/images/about_profile.webp" alt="Lanny Zhang" style="width: 150px; height: 150px; border-radius: 50%;" />
+					<picture>
+						<source type="image/webp" srcset="/images/about_profile.webp" />
+						<img src="/images/fallback/about_profile.png" alt="Lanny Zhang" style="width: 150px; height: 150px; border-radius: 50%;" />
+					</picture>
 				</div>
 
 				<!-- right information -->
@@ -70,6 +77,28 @@
 					</header>
 					<section class="about-section">
 						<p>I discover and capture unique moments through light and shadow, turning fleeting scenes into lasting memories.</p>
+						<div class="photography-gallery">
+							<picture>
+								<source type="image/webp" srcset="/images/photography_01.webp" />
+								<img src="/images/fallback/photography_01.jpg" width="1080" height="1667" alt="The towers of the Sagrada Família reflected in a pond" decoding="async" />
+							</picture>
+							<picture>
+								<source type="image/webp" srcset="/images/photography_02.webp" />
+								<img src="/images/fallback/photography_02.jpg" width="960" height="540" alt="An illuminated Ferris wheel on a pier at dusk" loading="lazy" decoding="async" />
+							</picture>
+							<picture>
+								<source type="image/webp" srcset="/images/photography_03.webp" />
+								<img src="/images/fallback/photography_03.jpg" width="960" height="540" alt="Two children watching waves break against the rocks" loading="lazy" decoding="async" />
+							</picture>
+							<picture>
+								<source type="image/webp" srcset="/images/photography_04.webp" />
+								<img src="/images/fallback/photography_04.jpg" width="960" height="540" alt="A ship passing wind turbines beneath a pink sky" loading="lazy" decoding="async" />
+							</picture>
+							<picture>
+								<source type="image/webp" srcset="/images/photography_05.webp" />
+								<img src="/images/fallback/photography_05.jpg" width="960" height="540" alt="Erasmus Bridge and the Rotterdam skyline at sunset" loading="lazy" decoding="async" />
+							</picture>
+						</div>
 						<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 							<iframe
 								src="https://www.youtube.com/embed/OQBdgAw4v-Q?si=DPtMJg8dcItwzTs1"
