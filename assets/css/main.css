@@ -2620,13 +2620,12 @@ input, select, textarea {
 
 	.photography-gallery {
 		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
+		grid-template-columns: minmax(0, 1fr);
 		gap: clamp(8px, 2vw, 1em);
 		margin-bottom: 1.5em;
 	}
 
 	.photography-gallery picture:first-child {
-		grid-column: 1 / -1;
 		justify-self: center;
 		width: 100%;
 		max-width: 24rem;
